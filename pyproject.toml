@@ -1,0 +1,23 @@
+[project]
+name = "0009-python-logging"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "logging>=0.4.9.6",
+]
+
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+# example
+[tool.hatch.build.targets.wheel]
+packages = ["src/utils"]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.17.6",
+]
